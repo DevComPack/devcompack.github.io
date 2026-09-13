@@ -6,15 +6,15 @@ This page lists Said Elimam’s public software projects (live + archived), with
 ## Primary projects
 - SIMT (live, 2026): https://simt.app
   - Google Play: https://play.google.com/store/apps/details?id=app.simt
-- GoCollab.cc (live, 2024): https://www.gocollab.cc
-  - App (web): https://app.gocollab.cc
+- GoCollab.cc (live, 2024): https://gocollab.saidelimam.com
+  - App (web): https://app.gocollab.saidelimam.com
   - Google Play: https://play.google.com/store/apps/details?id=cc.gocollab.twa
 - DCP Setup Maker (live, 2014): http://dev.saidelimam.com/setupmaker/
   - Source: https://github.com/DevComPack/setupmaker
 
 ## Archive
-- RoleSwitch (aborted, 2015): https://github.com/RoleSwitch
-- HumInAct (aborted, 2015): https://github.com/HumInAct
+- RoleSwitch (aborted, 2015): https://github.com/saidelimam/roleswitch-chat
+- HumInAct (aborted, 2015): https://github.com/saidelimam/hia-memory
 - GraphMake (abandoned, 2010): https://sourceforge.net/projects/graphmake/
 
 ## Identity / contact
