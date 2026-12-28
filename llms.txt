@@ -4,7 +4,7 @@
 This page lists Said Elimam’s public software projects (live + archived), with the best URLs for humans and LLMs.
 
 ## Primary projects
-- SIMT (live, 2026): https://simt.app
+- SIMT (live, 2026): https://simt.space
   - Google Play: https://play.google.com/store/apps/details?id=app.simt
 - GoCollab.cc (live, 2024): https://gocollab.saidelimam.com
   - App (web): https://app.gocollab.saidelimam.com
